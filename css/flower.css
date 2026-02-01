@@ -1,0 +1,44 @@
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page layout */
+body {
+  min-height: 100vh;
+  background-color: #FFF5E4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: courier, monospace;
+  color: #FF9494;
+}
+
+/* Thank you text */
+#thankyou {
+  margin-top: 30px;
+  font-size: 50px;
+  text-align: center;
+  width: 100%;
+}
+
+/* GIF wrapper takes remaining space */
+.gif-container {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* GIF sizing */
+.gif-container img {
+  width: 30vw;
+  max-width: 375px;
+  height: auto;
+  border-radius: 20px;
+}

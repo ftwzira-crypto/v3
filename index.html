@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine</title>
+    <link rel="stylesheet" href="css/valentine.css" />
+  </head>
+  <body>
+    <div id="valentineQuestion"><b>Will you be my valentine?(PLEJ)</b></div>
+    <button class="answerButton" id="yesButton" onclick="location.href='thankyou.html'">
+  Mhm ofcourse baby :>
+    </button>
+    <button class="answerButton" id="noButton">I no no wanna o(╥﹏╥)o</button>
+    <br />
+    <img src="please.png" height="498px" width="150px" alt="cat asking question" class="responsive" />
+   <script>
+  const noButton = document.getElementById("noButton");
+  const yesButton = document.getElementById("yesButton");
+
+  noButton.addEventListener("click", () => {
+    let size = window.getComputedStyle(yesButton).fontSize;
+    yesButton.style.fontSize = (parseInt(size) + 10) + "px";
+
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 200 - 100;
+    noButton.style.transform = `translate(${x}px, ${y}px)`;
+  });
+</script>
+
+  </body>
+</html>
